@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Plataforma-Android%20(APK%20Universal)-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.0-F59E0B?style=for-the-badge" alt="Versão v1.0.0" />
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.2-F59E0B?style=for-the-badge" alt="Versão v1.0.2" />
   <img src="https://img.shields.io/badge/Protocolo-OBD--II%20%2F%20UDS%20CAN-38BDF8?style=for-the-badge" alt="OBD-II / UDS" />
 </p>
 
@@ -81,20 +81,24 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
   - Combustível início → fim (e variação %) + botão para copiar o relatório completo ou excluir a viagem.
 
 ### 4. Manutenção Preventiva (com travas de segurança)
-- **Saúde do Filtro DPF, Bicos Injetores & Vida Útil do Óleo (Diesel):** leitura direta via UDS da obstrução do filtro DPF (`%`), status da regeneração, equilíbrio dos **4 bicos injetores (`mg/Hub`)** e percentual de **vida útil restante do óleo** (`100%` -> `0%`) com barras visuais coloridas.
-- **Vistoria & Saúde Geral:** leitura do chassi eletrônico (VIN), status da luz de injeção (MIL), prontidão de emissões (*Readiness Monitors*) e códigos de peça originais das centrais eletrônicas com cópia rápida.
+- **Saúde do Filtro DPF, Bicos Injetores & Vida Útil do Óleo (Diesel):** leitura direta via UDS da obstrução do filtro DPF (`%`), status da regeneração, **distância desde a última regeneração (km)**, **média entre regenerações (km)**, equilíbrio dos **4 bicos injetores (`mm³/i`)** com avaliação automática em linguagem simples e percentual de **vida útil restante do óleo** (`100%` -> `0%`).
+- **Vistoria & Saúde Geral:** leitura do **odômetro real na central do motor (ECM)**, consumo medido (`l/h`), pressão Rail e turbo desejados, chassi eletrônico (VIN), status da luz de injeção (MIL), prontidão de emissões (*Readiness Monitors*) e códigos de peça originais das centrais eletrônicas com cópia rápida.
 - Leitura dos contadores de manutenção do painel (distância restante, serviços restantes e referência) e do indicador de troca de óleo do motor.
 - Rotinas protegidas por **travas automáticas de segurança** (`0 km/h`, `0 RPM`, bateria entre `11,5 V` e `14,8 V` e confirmação explícita):
   - Reset de aviso de revisão no painel (compatível com Diesel e Flex);
   - Reset de troca de óleo do motor Diesel;
-  - Sangria / escorva da bomba elétrica de diesel (5s) após troca do filtro de combustível.
+  - Sangria / escorva da bomba elétrica de diesel (5s) após troca do filtro de combustível;
+  - Testes ativos de **Ventoinha 1 (baixa)** e **Ventoinha 2 (alta)** do radiador pela ECM.
 
-### 5. Conexão, Segundo Plano, Tela de Bloqueio & Economia de Bateria
-- **Bluetooth Classic (SPP):** compatível com adaptadores ELM327 Bluetooth pareados no Android (com suporte a permissões modernas do Android 12+).
-- **Notificação rica na tela de bloqueio:** exibe telemetria ao vivo (`km/h`, `RPM`, motor, turbo, bateria, DPF/Flex, distância da viagem e erros) direto na tela de bloqueio (`VISIBILITY_PUBLIC`), com botões rápidos **Abrir** e **Desconectar** sem precisar desbloquear o app.
+### 5. Conexão Inteligente, Segundo Plano, Tela de Bloqueio & Atualização Automática
+- **Bluetooth Classic (SPP) com Gatilho por Multimídia:** compatível com adaptadores ELM327 Bluetooth pareados no Android. Permite escolher **qualquer multimídia do carro** (original Uconnect, Pioneer, Android aftermarket, CarPlay/Android Auto box, etc.) como gatilho para conectar automaticamente no ELM327 ao entrar no veículo — sem tentativas repetidas em segundo plano e ignorando fones ou relógios.
+- **Desconexão automática inteligente:** detecta automaticamente carro desligado (CAN em repouso ou queda do adaptador), salva a viagem em andamento e encerra o serviço em segundo plano para consumo zero de bateria.
+- **Cores amigáveis ao usuário:** valores normais aparecem na cor natural do tema; itens que pedem **atenção** ficam em **laranja** (nome e valor) e condições **críticas/erros** ficam em **vermelho** (nome e valor).
+- **Atualização automática integrada:** verifica novas versões diretamente nas Releases oficiais do GitHub, baixa o APK com barra de progresso e abre o instalador nativo do Android.
+- **Notificação rica na tela de bloqueio:** exibe telemetria ao vivo (`km/h`, `RPM`, motor, turbo, bateria, DPF/Flex, distância da viagem e erros) direto na tela de bloqueio (`VISIBILITY_PUBLIC`), com botões rápidos **Abrir** e **Desconectar**.
 - **Widget Android (Tela Inicial e Tela de Bloqueio):** widget escuro nativo (`home_screen|keyguard`) com velocidade, RPM, temperatura do motor, bateria, status DPF/Turbo, viagem e contador de erros — atualizado passivamente (`updatePeriodMillis=0`, zero consumo quando offline).
 - **Alertas críticos na tela de bloqueio:** notificações de alta prioridade para superaquecimento (`>= 102 °C`), bateria baixa (`< 11,8 V`), regeneração do DPF e novos códigos de erro.
-- **Otimização de bateria:** polling adaptativo (`1,2 s` em 1º plano → `3 s` em 2º plano andando → `6 s` parado → `12 s` com ignição desligada), corte de ~65% do tráfego Bluetooth em 2º plano, suspensão de redesenho de UI/gráficos com tela apagada, liberação automática de tela/`WakeLock` em repouso e atalho direto para liberar otimização de bateria do Android.
+- **Otimização de bateria:** polling adaptativo (`1,2 s` em 1º plano → `3 s` em 2º plano andando → `6 s` parado → `12 s` com ignição desligada), corte de ~65% do tráfego Bluetooth em 2º plano, suspensão de redesenho de UI/gráficos com tela apagada, liberação automática de tela/`WakeLock` em repouso e reconhecimento imediato da permissão de bateria do Android.
 - **Console de Logs persistente:** registro das comunicações com filtro *Só erros* e cópia rápida para a área de transferência.
 
 ---
@@ -114,12 +118,29 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
 4. Conclua a instalação e abra o **Compass OBD**.
 5. No primeiro uso via Bluetooth, pareie seu adaptador OBD-II nas configurações do Android, abra a aba **Conexão**, toque em **Buscar Aparelhos Bluetooth** e aceite a permissão de dispositivos próximos.
 
-### Verificação de integridade (`v1.0.0`)
+### Verificação de integridade (`v1.0.2`)
 
 ```text
 Arquivo: compass_obd.apk
-SHA-256: 69227DBC7644E366C2D40E05813EFA92FAD7ED5D1CF9E5C996C21E89638CEA14
+SHA-256: 8F83DBC8E1E0A02A1C04640C2F25CF1C8CB284F8D5C53A5BB35DD62DCCCF4D59
 ```
+
+---
+
+## Changelog
+
+### `v1.0.2`
+- **Bicos Injetores (Diesel EDC17C69):** leitura real validada dos 4 cilindros em `mm³/i` com resumo em linguagem simples (Normal ≤ `1,50`, Atenção `1,51–2,50`, Investigar > `2,50`).
+- **Novas leituras ECM (Diesel):** distância desde a última regeneração do DPF (`km`), média entre regenerações (`km`), odômetro real da central do motor (`km`), consumo medido (`l/h`), pressão Rail desejada (`bar`) e pressão do turbo desejada (`mbar`).
+- **Testes ativos de radiador (Diesel):** acionamento seguro de **Ventoinha 1 (baixa)** e **Ventoinha 2 (alta)** pela ECM com travas de segurança.
+- **Atualização automática no app:** verificação automática nas Releases do GitHub, banner de nova versão, botão *Verificar atualizações* em *Sobre*, download com progresso e instalação nativa Android.
+- **Conexão automática por Gatilho de Multimídia:** removido o loop periódico de tentativas; agora o usuário escolhe qualquer multimídia Bluetooth do carro (original ou trocada) como gatilho exato por endereço MAC, ignorando fones/relógios e economizando bateria.
+- **Desconexão automática inteligente:** detecta carro desligado (45s de CAN em repouso ou queda do link), salva a viagem automaticamente e encerra o Bluetooth/serviço em segundo plano sem reconectar indevidamente.
+- **Cores amigáveis em todo o app:** estado normal na cor natural do tema; **laranja** (nome e valor) para atenção; **vermelho** (nome e valor) para alertas críticos e erros.
+- **UX & Estabilidade:** popup modal de carregamento durante conexões e leituras manuais, atualização imediata do status de otimização de bateria ao retornar das configurações do Android e correção de layout no card de bateria.
+
+### `v1.0.0`
+- Lançamento inicial: painel ao vivo (Diesel + Flex automático), gráficos em tempo real, leitura e limpeza multi-módulo de erros com catálogo offline, relatório de viagens em tela cheia, manutenção preventiva (DPF, óleo, revisão, escorva da bomba), execução em segundo plano com notificação na tela de bloqueio e Widget Android.
 
 ---
 
