@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Plataforma-Android%20(APK%20Universal)-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.2-F59E0B?style=for-the-badge" alt="Versão v1.0.2" />
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.3-F59E0B?style=for-the-badge" alt="Versão v1.0.3" />
   <img src="https://img.shields.io/badge/Protocolo-OBD--II%20%2F%20UDS%20CAN-38BDF8?style=for-the-badge" alt="OBD-II / UDS" />
 </p>
 
@@ -93,7 +93,7 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
 ### 5. Conexão Inteligente, Segundo Plano, Tela de Bloqueio & Atualização Automática
 - **Bluetooth Classic (SPP) com Gatilho por Multimídia:** compatível com adaptadores ELM327 Bluetooth pareados no Android. Permite escolher **qualquer multimídia do carro** (original Uconnect, Pioneer, Android aftermarket, CarPlay/Android Auto box, etc.) como gatilho para conectar automaticamente no ELM327 ao entrar no veículo — sem tentativas repetidas em segundo plano e ignorando fones ou relógios.
 - **Desconexão automática inteligente:** detecta automaticamente carro desligado (CAN em repouso ou queda do adaptador), salva a viagem em andamento e encerra o serviço em segundo plano para consumo zero de bateria.
-- **Cores amigáveis ao usuário:** valores normais aparecem na cor natural do tema; itens que pedem **atenção** ficam em **laranja** (nome e valor) e condições **críticas/erros** ficam em **vermelho** (nome e valor).
+- **Destaque visual claro para erros:** painel e manutenção preservam as cores originais do tema para leitura rápida e destacam automaticamente em **vermelho** (nome e valor) apenas quando há condição crítica ou erro real.
 - **Atualização automática integrada:** verifica novas versões diretamente nas Releases oficiais do GitHub, baixa o APK com barra de progresso e abre o instalador nativo do Android.
 - **Notificação rica na tela de bloqueio:** exibe telemetria ao vivo (`km/h`, `RPM`, motor, turbo, bateria, DPF/Flex, distância da viagem e erros) direto na tela de bloqueio (`VISIBILITY_PUBLIC`), com botões rápidos **Abrir** e **Desconectar**.
 - **Widget Android (Tela Inicial e Tela de Bloqueio):** widget escuro nativo (`home_screen|keyguard`) com velocidade, RPM, temperatura do motor, bateria, status DPF/Turbo, viagem e contador de erros — atualizado passivamente (`updatePeriodMillis=0`, zero consumo quando offline).
@@ -118,16 +118,19 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
 4. Conclua a instalação e abra o **Compass OBD**.
 5. No primeiro uso via Bluetooth, pareie seu adaptador OBD-II nas configurações do Android, abra a aba **Conexão**, toque em **Buscar Aparelhos Bluetooth** e aceite a permissão de dispositivos próximos.
 
-### Verificação de integridade (`v1.0.2`)
+### Verificação de integridade (`v1.0.3`)
 
 ```text
 Arquivo: compass_obd.apk
-SHA-256: 8F83DBC8E1E0A02A1C04640C2F25CF1C8CB284F8D5C53A5BB35DD62DCCCF4D59
+SHA-256: 76372352D2BB51BDB0C7CC95DEB3E1EF09D7992F7DBB7B3DB9EE75FEB8A52606
 ```
 
 ---
 
 ## Changelog
+
+### `v1.0.3`
+- **Ajuste visual de cores:** restaurado o tema colorido original no Painel e na aba Manutenção (velocidade em ciano, RPM/turbo/revisão em âmbar, bateria/tanque/óleo/bicos saudáveis em verde), mantendo o destaque em **vermelho** no nome e no valor exclusivamente quando houver erro ou condição crítica.
 
 ### `v1.0.2`
 - **Bicos Injetores (Diesel EDC17C69):** leitura real validada dos 4 cilindros em `mm³/i` com resumo em linguagem simples (Normal ≤ `1,50`, Atenção `1,51–2,50`, Investigar > `2,50`).
