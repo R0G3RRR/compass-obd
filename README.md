@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Plataforma-Android%20(APK%20Universal)-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.3-F59E0B?style=for-the-badge" alt="Versão v1.0.3" />
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.4-F59E0B?style=for-the-badge" alt="Versão v1.0.4" />
   <img src="https://img.shields.io/badge/Protocolo-OBD--II%20%2F%20UDS%20CAN-38BDF8?style=for-the-badge" alt="OBD-II / UDS" />
 </p>
 
@@ -69,7 +69,7 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
   - Explicação simples do problema;
   - Interpretação do subtipo elétrico (ex.: curto-circuito, circuito aberto/desconectado, mensagem ausente);
   - Passo a passo de verificação;
-  - Peça relacionada e referências de catálogo para consulta (sempre confirme a aplicação exata pelo chassi/VIN antes da compra).
+  - Peça relacionada, códigos OEM/equivalentes limpos para cópia individual e botão de pesquisa direta no Google (sempre confirme a aplicação exata pelo chassi/VIN antes da compra).
 
 ### 3. Viagens (Relatório Completo em Tela Cheia & Histórico)
 - **Gravação automática ou manual:** inicia automaticamente quando o veículo entra em movimento (ou pelo botão manual) e salva o relatório completo no banco de dados local ao finalizar ou desconectar.
@@ -118,16 +118,20 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
 4. Conclua a instalação e abra o **Compass OBD**.
 5. No primeiro uso via Bluetooth, pareie seu adaptador OBD-II nas configurações do Android, abra a aba **Conexão**, toque em **Buscar Aparelhos Bluetooth** e aceite a permissão de dispositivos próximos.
 
-### Verificação de integridade (`v1.0.3`)
+### Verificação de integridade (`v1.0.4`)
 
 ```text
 Arquivo: compass_obd.apk
-SHA-256: 76372352D2BB51BDB0C7CC95DEB3E1EF09D7992F7DBB7B3DB9EE75FEB8A52606
+SHA-256: 8E871EE82827AC5A51D5B02E590B475A538207EEAF0C7F2B902D0E863684A6C9
 ```
 
 ---
 
 ## Changelog
+
+### `v1.0.4`
+- **Catálogo de peças e busca aprimorados:** códigos OEM e equivalentes de mercado (Bosch, Pierburg, TSA, DS, Moura, Heliar) agora são listados e copiados individualmente, sem parênteses ou textos extras que atrapalhavam a pesquisa.
+- **Pesquisa direta no Google:** adicionado termo comercial pronto por peça com botão de cópia rápida e botão **Pesquisar no Google** direto no guia de erros.
 
 ### `v1.0.3`
 - **Ajuste visual de cores:** restaurado o tema colorido original no Painel e na aba Manutenção (velocidade em ciano, RPM/turbo/revisão em âmbar, bateria/tanque/óleo/bicos saudáveis em verde), mantendo o destaque em **vermelho** no nome e no valor exclusivamente quando houver erro ou condição crítica.
