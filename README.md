@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Plataforma-Android%20(APK%20Universal)-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.4-F59E0B?style=for-the-badge" alt="Versão v1.0.4" />
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.5-F59E0B?style=for-the-badge" alt="Versão v1.0.5" />
   <img src="https://img.shields.io/badge/Protocolo-OBD--II%20%2F%20UDS%20CAN-38BDF8?style=for-the-badge" alt="OBD-II / UDS" />
 </p>
 
@@ -63,7 +63,7 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
 - **Monitoramento contínuo em movimento:** checagem periódica somente leitura de códigos confirmados e pendentes.
 - **Varredura multi-módulo sob demanda:** leitura de falhas via OBD-II padrão e UDS (Motor, Câmbio, Painel, Carroceria, além de consulta estendida a ABS/ESC, Direção EPS, 4x4/AWD e Clima) com **agrupamento inteligente** de códigos da mesma descrição.
 - **Freeze Frame (Foto do Momento do Erro):** leitura via OBD-II Modo `02` mostrando velocidade, giro (RPM), temperatura, carga e pressão no instante em que a última falha ocorreu.
-- **Limpeza de erros memorizados:** opção para limpar erros memorizados (geral ou por módulo via OBD-II `04` + UDS `14 FF FF FF`), protegida por travas obrigatórias (`0 km/h`, `0 RPM` e bateria na faixa segura) e re-escaneamento automático para confirmar o que foi limpo.
+- **Limpeza de erros memorizados** limitada ao motor e ao painel identificados, com o carro parado, motor desligado, tensão verificada e nova leitura das falhas.
 - **Histórico salvo localmente no celular:** os erros detectados (com data e hora) e eventuais falhas de conexão permanecem salvos no aparelho mesmo após fechar e reabrir o app.
 - **Guia de solução e peças offline:** ao tocar em qualquer código de erro — ou digitá-lo no campo **Consultar Código de Erro** — o aplicativo exibe:
   - Explicação simples do problema;
@@ -81,11 +81,14 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
   - Combustível início → fim (e variação %) + botão para copiar o relatório completo ou excluir a viagem.
 
 ### 4. Manutenção Preventiva (com travas de segurança)
+
+**Perfis de veículo** — Use **Coletar perfil do veículo** com o veículo estacionado para registrar os dados técnicos do motor e do painel. O perfil informado manualmente serve apenas para o relatório. As leituras específicas de manutenção e os comandos abaixo exigem o conjunto de centrais reconhecido do Compass MP 2.0 Multijet diesel. Outros conjuntos permanecem em modo somente leitura.
+
 - **Saúde do Filtro DPF, Bicos Injetores & Vida Útil do Óleo (Diesel):** leitura direta via UDS da obstrução do filtro DPF (`%`), status da regeneração, **distância desde a última regeneração (km)**, **média entre regenerações (km)**, equilíbrio dos **4 bicos injetores (`mm³/i`)** com avaliação automática em linguagem simples e percentual de **vida útil restante do óleo** (`100%` -> `0%`).
 - **Vistoria & Saúde Geral:** leitura do **odômetro real na central do motor (ECM)**, consumo medido (`l/h`), pressão Rail e turbo desejados, chassi eletrônico (VIN), status da luz de injeção (MIL), prontidão de emissões (*Readiness Monitors*) e códigos de peça originais das centrais eletrônicas com cópia rápida.
 - Leitura dos contadores de manutenção do painel (distância restante, serviços restantes e referência) e do indicador de troca de óleo do motor.
 - Rotinas protegidas por **travas automáticas de segurança** (`0 km/h`, `0 RPM`, bateria entre `11,5 V` e `14,8 V` e confirmação explícita):
-  - Reset de aviso de revisão no painel (compatível com Diesel e Flex);
+  - Reset de aviso de revisão no painel do perfil validado;
   - Reset de troca de óleo do motor Diesel;
   - Sangria / escorva da bomba elétrica de diesel (5s) após troca do filtro de combustível;
   - Testes ativos de **Ventoinha 1 (baixa)** e **Ventoinha 2 (alta)** do radiador pela ECM.
@@ -118,16 +121,24 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
 4. Conclua a instalação e abra o **Compass OBD**.
 5. No primeiro uso via Bluetooth, pareie seu adaptador OBD-II nas configurações do Android, abra a aba **Conexão**, toque em **Buscar Aparelhos Bluetooth** e aceite a permissão de dispositivos próximos.
 
-### Verificação de integridade (`v1.0.4`)
+### Verificação de integridade (`v1.0.5`)
 
 ```text
 Arquivo: compass_obd.apk
-SHA-256: 8E871EE82827AC5A51D5B02E590B475A538207EEAF0C7F2B902D0E863684A6C9
+SHA-256: 65CE75D9C7715D8244AC9E75DE72E9FBCB46DD55D49438520E6F48FC49A656A6
 ```
 
 ---
 
 ## Changelog
+
+### `v1.0.5`
+- Identificação automática do motor e do painel. As rotinas de manutenção exigem a combinação de centrais cadastrada para o Compass MP 2.0 Multijet diesel.
+- Centrais desconhecidas ou com identificação incompleta ficam em modo somente leitura. A limpeza de falhas fica restrita ao motor e ao painel reconhecidos.
+- Em **Manutenção → Coletar perfil do veículo**, escolha modelo, motor e ano para gerar um JSON local. A opção **Copiar JSON** inclui identificadores técnicos e PIDs disponíveis, sem VIN ou endereço Bluetooth.
+- O catálogo inclui Compass, Commander e Renegade. A seleção manual serve para documentar a coleta e não habilita comandos. A comunicação depende do protocolo e das centrais do veículo.
+
+A versão foi verificada em testes automatizados e simulação. Ainda falta a validação desta atualização em veículo real.
 
 ### `v1.0.4`
 - **Catálogo de peças e busca aprimorados:** códigos OEM e equivalentes de mercado (Bosch, Pierburg, TSA, DS, Moura, Heliar) agora são listados e copiados individualmente, sem parênteses ou textos extras que atrapalhavam a pesquisa.
