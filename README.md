@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Plataforma-Android%20(APK%20Universal)-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.5-F59E0B?style=for-the-badge" alt="Versão v1.0.5" />
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.6-F59E0B?style=for-the-badge" alt="Versão v1.0.6" />
   <img src="https://img.shields.io/badge/Protocolo-OBD--II%20%2F%20UDS%20CAN-38BDF8?style=for-the-badge" alt="OBD-II / UDS" />
 </p>
 
@@ -121,16 +121,21 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
 4. Conclua a instalação e abra o **Compass OBD**.
 5. No primeiro uso via Bluetooth, pareie seu adaptador OBD-II nas configurações do Android, abra a aba **Conexão**, toque em **Buscar Aparelhos Bluetooth** e aceite a permissão de dispositivos próximos.
 
-### Verificação de integridade (`v1.0.5`)
+### Verificação de integridade (`v1.0.6`)
 
 ```text
 Arquivo: compass_obd.apk
-SHA-256: 65CE75D9C7715D8244AC9E75DE72E9FBCB46DD55D49438520E6F48FC49A656A6
+SHA-256: A85B74D61BEEB5EE9B8F32C1BCF1DAF315B02F3C4A88738B99315F4327A35AFC
 ```
 
 ---
 
 ## Changelog
+
+### `v1.0.6`
+- Corrigido um fechamento inesperado ao iniciar o monitoramento em segundo plano sem as permissões exigidas pelo Android.
+- Se o Android negar a inicialização do serviço, o app encerra a tentativa e mantém a interface disponível.
+- Versão pública sem o simulador LAB.
 
 ### `v1.0.5`
 - Identificação automática do motor e do painel. As rotinas de manutenção exigem a combinação de centrais cadastrada para o Compass MP 2.0 Multijet diesel.
