@@ -138,40 +138,9 @@ SHA-256: A85B74D61BEEB5EE9B8F32C1BCF1DAF315B02F3C4A88738B99315F4327A35AFC
 
 ---
 
-## Changelog
+## Histórico de versões
 
-### `v1.0.6`
-- Corrigido um fechamento inesperado ao iniciar o monitoramento em segundo plano sem as permissões exigidas pelo Android.
-- Se o Android negar a inicialização do serviço, o app encerra a tentativa e mantém a interface disponível.
-- Versão pública sem o simulador LAB.
-
-### `v1.0.5`
-- Identificação automática do motor e do painel. As rotinas de manutenção exigem a combinação de centrais cadastrada para o Compass MP 2.0 Multijet diesel.
-- Centrais desconhecidas ou com identificação incompleta ficam em modo somente leitura. A limpeza de falhas fica restrita ao motor e ao painel reconhecidos.
-- Em **Manutenção → Coletar perfil do veículo**, escolha modelo, motor e ano para gerar um JSON local. A opção **Copiar JSON** inclui identificadores técnicos e PIDs disponíveis, sem VIN ou endereço Bluetooth.
-- O catálogo inclui Compass, Commander e Renegade. A seleção manual serve para documentar a coleta e não habilita comandos. A comunicação depende do protocolo e das centrais do veículo.
-
-A versão foi verificada em testes automatizados e simulação. Ainda falta a validação desta atualização em veículo real.
-
-### `v1.0.4`
-- **Catálogo de peças e busca aprimorados:** códigos OEM e equivalentes de mercado (Bosch, Pierburg, TSA, DS, Moura, Heliar) agora são listados e copiados individualmente, sem parênteses ou textos extras que atrapalhavam a pesquisa.
-- **Pesquisa direta no Google:** adicionado termo comercial pronto por peça com botão de cópia rápida e botão **Pesquisar no Google** direto no guia de erros.
-
-### `v1.0.3`
-- **Ajuste visual de cores:** restaurado o tema colorido original no Painel e na aba Manutenção (velocidade em ciano, RPM/turbo/revisão em âmbar, bateria/tanque/óleo/bicos saudáveis em verde), mantendo o destaque em **vermelho** no nome e no valor exclusivamente quando houver erro ou condição crítica.
-
-### `v1.0.2`
-- **Bicos Injetores (Diesel EDC17C69):** leitura real validada dos 4 cilindros em `mm³/i` com resumo em linguagem simples (Normal ≤ `1,50`, Atenção `1,51–2,50`, Investigar > `2,50`).
-- **Novas leituras ECM (Diesel):** distância desde a última regeneração do DPF (`km`), média entre regenerações (`km`), odômetro real da central do motor (`km`), consumo medido (`l/h`), pressão Rail desejada (`bar`) e pressão do turbo desejada (`mbar`).
-- **Testes ativos de radiador (Diesel):** acionamento seguro de **Ventoinha 1 (baixa)** e **Ventoinha 2 (alta)** pela ECM com travas de segurança.
-- **Atualização automática no app:** verificação automática nas Releases do GitHub, banner de nova versão, botão *Verificar atualizações* em *Sobre*, download com progresso e instalação nativa Android.
-- **Conexão automática por Gatilho de Multimídia:** removido o loop periódico de tentativas; agora o usuário escolhe qualquer multimídia Bluetooth do carro (original ou trocada) como gatilho exato por endereço MAC, ignorando fones/relógios e economizando bateria.
-- **Desconexão automática inteligente:** detecta carro desligado (45s de CAN em repouso ou queda do link), salva a viagem automaticamente e encerra o Bluetooth/serviço em segundo plano sem reconectar indevidamente.
-- **Cores amigáveis em todo o app:** estado normal na cor natural do tema; **laranja** (nome e valor) para atenção; **vermelho** (nome e valor) para alertas críticos e erros.
-- **UX & Estabilidade:** popup modal de carregamento durante conexões e leituras manuais, atualização imediata do status de otimização de bateria ao retornar das configurações do Android e correção de layout no card de bateria.
-
-### `v1.0.0`
-- Lançamento inicial: painel ao vivo (Diesel + Flex automático), gráficos em tempo real, leitura e limpeza multi-módulo de erros com catálogo offline, relatório de viagens em tela cheia, manutenção preventiva (DPF, óleo, revisão, escorva da bomba), execução em segundo plano com notificação na tela de bloqueio e Widget Android.
+[Consultar as melhorias e correções de cada versão](CHANGELOG.md)
 
 ---
 

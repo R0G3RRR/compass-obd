@@ -1,0 +1,38 @@
+# Histórico de versões do Compass OBD
+
+[Voltar ao aplicativo e ao download](README.md)
+
+## `v1.0.6`
+- Corrigido um fechamento inesperado ao iniciar o monitoramento em segundo plano sem as permissões exigidas pelo Android.
+- Se o Android negar a inicialização do serviço, o app encerra a tentativa e mantém a interface disponível.
+
+## `v1.0.5`
+- Identificação automática do motor e do painel. As rotinas de manutenção exigem a combinação de centrais cadastrada para o Compass MP 2.0 Multijet diesel.
+- Centrais desconhecidas ou com identificação incompleta ficam em modo somente leitura. A limpeza de falhas fica restrita ao motor e ao painel reconhecidos.
+- Em **Manutenção → Coletar perfil do veículo**, escolha modelo, motor e ano para gerar um JSON local. A opção **Copiar JSON** inclui identificadores técnicos e PIDs disponíveis, sem VIN ou endereço Bluetooth.
+- O catálogo inclui Compass, Commander e Renegade. A seleção manual serve para documentar a coleta e não habilita comandos. A comunicação depende do protocolo e das centrais do veículo.
+
+A versão foi verificada em testes automatizados e simulação. Ainda falta a validação desta atualização em veículo real.
+
+## `v1.0.4`
+
+- O guia de falhas passou a separar códigos originais e equivalentes de mercado, com cópia individual.
+- Cada peça ganhou um termo de pesquisa pronto e um botão para pesquisar no Google.
+
+## `v1.0.3`
+
+- O painel e a manutenção recuperaram as cores por tipo de leitura. O vermelho passou a destacar erros e condições críticas.
+
+## `v1.0.2`
+
+- Correções dos quatro cilindros no diesel EDC17C69, com faixas indicativas em mm³/i.
+- Novas leituras de distância e média entre regenerações do DPF, hodômetro da central, consumo por hora e pressões desejadas do rail e do turbo.
+- Testes das duas velocidades da ventoinha no diesel, com verificações de segurança.
+- Verificação de atualizações pelo GitHub, com aviso no aplicativo, progresso de download e instalação pelo Android.
+- Conexão automática ao reconhecer a multimídia Bluetooth escolhida. Ao detectar o desligamento do carro, o aplicativo salva a viagem e encerra a conexão.
+- Cores para alertas, indicador de carregamento, atualização da otimização de bateria e ajustes no cartão de bateria.
+
+## `v1.0.0`
+
+- Primeira versão com painel diesel e flex, gráficos, diagnóstico de vários módulos, catálogo offline de falhas e histórico de viagens.
+- Manutenção do DPF, óleo, revisão e escorva da bomba, monitoramento em segundo plano, notificação na tela bloqueada e widget Android.
