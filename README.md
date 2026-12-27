@@ -19,11 +19,12 @@
     <img src="https://img.shields.io/badge/BAIXAR%20APK%20(compass__obd.apk)-F59E0B?style=for-the-badge&logo=download&logoColor=0B0F14" alt="Baixar APK" />
   </a>
   <a href="https://r0g3rrr.github.io/compass-obd-web/">
-    <img src="https://img.shields.io/badge/Abrir%20Compass%20OBD%20Web-08675F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir Compass OBD Web" />
+    <img src="assets/compass-web.svg" alt="Abrir Compass OBD Web" />
   </a>
 </p>
 
 <p align="center">
+  <a href="https://r0g3rrr.github.io/compass-obd-web/"><strong>Acessar a versão web</strong></a><br/>
   No Chrome, experimente a demonstração sem instalar o APK ou conecte um ELM327 compatível para consultar falhas em modo somente leitura.
 </p>
 
