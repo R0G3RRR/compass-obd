@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Plataforma-Android%20(APK%20Universal)-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.6-F59E0B?style=for-the-badge" alt="Versão v1.0.6" />
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.7-F59E0B?style=for-the-badge" alt="Versão v1.0.7" />
   <img src="https://img.shields.io/badge/Protocolo-OBD--II%20%2F%20UDS%20CAN-38BDF8?style=for-the-badge" alt="OBD-II / UDS" />
 </p>
 
@@ -114,6 +114,18 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
 
 ---
 
+### 6. Saúde e relatório em PDF
+
+Abra **Saúde** para consultar os oito sistemas monitorados. O aplicativo indica quando a informação é histórica ou quando faltam dados. Use **Salvar PDF** para guardar o relatório no Android ou **Compartilhar** para escolher o destinatário.
+
+- A primeira página destaca o que investigar, a manutenção, o filtro de partículas e os dados disponíveis no momento da falha.
+- O diagnóstico reúne códigos equivalentes e preserva datas, contagens e detalhes elétricos. Cada grupo explica o que observar e sugere verificações para a oficina.
+- Em **Arquivos e histórico**, exporte o log técnico ou salve um backup JSON. Para combinar históricos, desconecte o veículo antes de restaurar. O histórico pode incluir mais de um carro.
+
+As distâncias de regeneração do DPF estão em validação. A vida útil estimada do óleo não mede o nível no motor. As permissões usam as centrais e o combustível, sem validação automática do chassi. Use somente as leituras em outros veículos.
+
+---
+
 ## Requisitos
 
 - **Sistema:** Android 8.0 ou superior (APK universal otimizado para `arm64-v8a`, `armeabi-v7a` e `x86_64`).
@@ -129,11 +141,11 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
 4. Conclua a instalação e abra o **Compass OBD**.
 5. No primeiro uso via Bluetooth, pareie seu adaptador OBD-II nas configurações do Android, abra a aba **Conexão**, toque em **Buscar Aparelhos Bluetooth** e aceite a permissão de dispositivos próximos.
 
-### Verificação de integridade (`v1.0.6`)
+### Verificação de integridade (`v1.0.7`)
 
 ```text
 Arquivo: compass_obd.apk
-SHA-256: A85B74D61BEEB5EE9B8F32C1BCF1DAF315B02F3C4A88738B99315F4327A35AFC
+SHA-256: 487DD6D65B424DCDF352114C21DC59868E6173FA5650F01ECC6FF7078AF8FA48
 ```
 
 ---

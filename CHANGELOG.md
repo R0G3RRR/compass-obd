@@ -2,6 +2,19 @@
 
 [Voltar ao aplicativo e ao download](README.md)
 
+## [v1.0.7](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.7)
+
+### Relatório de saúde em PDF
+
+Abra **Saúde → Salvar PDF** para guardar o relatório no celular ou **Compartilhar** para enviá-lo à oficina. O resumo destaca as leituras disponíveis, a origem dos dados e o que conferir primeiro. O relatório separa os códigos da conexão atual, o histórico e os dados registrados no momento da falha.
+
+- **Diagnóstico** — Códigos com a mesma orientação, central e estado aparecem juntos. Cada código mantém as datas, a contagem de conexões e o detalhe elétrico disponível. Há orientações para o motorista e verificações sugeridas para a oficina.
+- **Manutenção** — Histórico de eventos e acompanhamento das regenerações observadas do filtro de partículas. A distância desde a última regeneração e a média informada pela central continuam em validação.
+- **Conexão** — Teste de leitura do adaptador ELM327, tempo de resposta e exportação do log técnico.
+- **Backup** — Salve o histórico em JSON e combine os registros com o veículo desconectado. Guarde o arquivo em local privado.
+
+As permissões de manutenção continuam baseadas nas centrais e no combustível. O aplicativo não confirma automaticamente o modelo pelo chassi. Em outro veículo, use apenas as leituras. Os códigos indicam o que investigar e não comprovam a necessidade de trocar peças.
+
 ## `v1.0.6`
 - Corrigido um fechamento inesperado ao iniciar o monitoramento em segundo plano sem as permissões exigidas pelo Android.
 - Se o Android negar a inicialização do serviço, o app encerra a tentativa e mantém a interface disponível.
