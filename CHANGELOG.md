@@ -2,6 +2,14 @@
 
 [Voltar ao aplicativo e ao download](README.md)
 
+## [v1.0.10](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.10)
+
+- A seção **Resets manuais** aparece no início da aba **Manutenção** ao escolher Compass, Renegade, Toro, 500X ou Tipo.
+- O app confere o painel para zerar o aviso de revisão e a central do motor para registrar a troca de óleo. Se uma central estiver sem identificação, a outra pode continuar disponível. Use **Verificar centrais novamente** para repetir a leitura.
+- A confirmação pode ser aberta enquanto o app aguarda a leitura de velocidade ou rotação. Antes do envio, o app exige veículo parado, motor desligado e tensão adequada.
+
+O modo automático mantém a verificação de software e versão. No modo manual, cada reset exige hardware compatível e aceite individual do termo após o serviço. A presença do botão não garante compatibilidade. Os perfis Fiat ainda não foram validados em veículo real.
+
 ## [v1.0.9](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.9)
 
 - **Manut. → Escolher Veículo** permite manter a identificação automática pelo ELM327 ou selecionar o perfil com a foto do veículo. A escolha fica salva no aparelho.
