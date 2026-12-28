@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Plataforma-Android%20(APK%20Universal)-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.7-F59E0B?style=for-the-badge" alt="Versão v1.0.7" />
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.8-F59E0B?style=for-the-badge" alt="Versão v1.0.8" />
   <img src="https://img.shields.io/badge/Protocolo-OBD--II%20%2F%20UDS%20CAN-38BDF8?style=for-the-badge" alt="OBD-II / UDS" />
 </p>
 
@@ -37,6 +37,8 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
 > **Interface amigável:** cada grupo de informações possui um ícone de informação `(i)` explicando em linguagem simples o que o indicador significa, qual é a faixa normal de operação e quando ficar atento.
 
 ---
+
+Na primeira abertura, o guia apresenta as seis abas. Para rever as explicações ou enviar uma sugestão, toque em **ⓘ Sobre o app**.
 
 ## Capturas de tela
 
@@ -119,8 +121,10 @@ O **Compass OBD** foi desenvolvido para oferecer uma interface limpa, escura (ot
 Abra **Saúde** para consultar os oito sistemas monitorados. O aplicativo indica quando a informação é histórica ou quando faltam dados. Use **Salvar PDF** para guardar o relatório no Android ou **Compartilhar** para escolher o destinatário.
 
 - A primeira página destaca o que investigar, a manutenção, o filtro de partículas e os dados disponíveis no momento da falha.
-- O diagnóstico reúne códigos equivalentes e preserva datas, contagens e detalhes elétricos. Cada grupo explica o que observar e sugere verificações para a oficina.
+- O diagnóstico reúne códigos equivalentes e preserva datas, contagens e detalhes elétricos. Cada grupo explica o que observar e sugere o que verificar.
 - Em **Arquivos e histórico**, exporte o log técnico ou salve um backup JSON. Para combinar históricos, desconecte o veículo antes de restaurar. O histórico pode incluir mais de um carro.
+
+Em motores diesel compatíveis, a aba Manutenção e o PDF incluem até dez indicadores de regeneração do filtro, trocas de óleo e carga da bateria. Confira no veículo qualquer distância de revisão marcada como experimental. O reset continua restrito ao perfil validado.
 
 As distâncias de regeneração do DPF estão em validação. A vida útil estimada do óleo não mede o nível no motor. As permissões usam as centrais e o combustível, sem validação automática do chassi. Use somente as leituras em outros veículos.
 
@@ -141,11 +145,11 @@ As distâncias de regeneração do DPF estão em validação. A vida útil estim
 4. Conclua a instalação e abra o **Compass OBD**.
 5. No primeiro uso via Bluetooth, pareie seu adaptador OBD-II nas configurações do Android, abra a aba **Conexão**, toque em **Buscar Aparelhos Bluetooth** e aceite a permissão de dispositivos próximos.
 
-### Verificação de integridade (`v1.0.7`)
+### Verificação de integridade (`v1.0.8`)
 
 ```text
 Arquivo: compass_obd.apk
-SHA-256: 487DD6D65B424DCDF352114C21DC59868E6173FA5650F01ECC6FF7078AF8FA48
+SHA-256: 8D066DD5F77CC0C5DBA333A3BDF86AB7C5810583A8D413373CD4E45D0366880D
 ```
 
 ---

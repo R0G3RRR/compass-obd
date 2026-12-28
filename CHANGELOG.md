@@ -2,6 +2,16 @@
 
 [Voltar ao aplicativo e ao download](README.md)
 
+## [v1.0.8](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.8)
+
+- **Primeiros passos** — O guia apresenta as seis abas. Para consultá-lo novamente, abra **Sobre o app → Rever tutorial**.
+- **Saúde** — O app e o PDF mostram até dez indicadores adicionais sobre regeneração do filtro de partículas, trocas de óleo e carga da bateria nos veículos compatíveis.
+- **Motor diesel** — A identificação da central ganhou uma segunda tentativa. O app pode consultar bicos, filtro e óleo mesmo com um painel diferente, dependendo das respostas da central.
+- **Revisão** — Em painéis diferentes, a distância aparece como experimental. Confira o valor no veículo. O reset continua restrito ao perfil validado.
+- **Contato** — Em **Sobre o app**, escreva uma sugestão ou copie o endereço de contato.
+
+As novas leituras foram testadas em bancada. A disponibilidade varia conforme a central. O app não verifica automaticamente o modelo pelo chassi. Em outros veículos, use apenas as leituras.
+
 ## [v1.0.7](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.7)
 
 ### Relatório de saúde em PDF
