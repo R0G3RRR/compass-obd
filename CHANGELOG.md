@@ -2,6 +2,17 @@
 
 [Voltar ao aplicativo e ao download](README.md)
 
+## [v1.0.9](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.9)
+
+- **Manut. → Escolher Veículo** permite manter a identificação automática pelo ELM327 ou selecionar o perfil com a foto do veículo. A escolha fica salva no aparelho.
+- **Jeep Renegade 2.0 Multijet diesel 2016** recebeu suporte aos resets de revisão e troca de óleo para o conjunto de referência com motor `55265162` e painel `100224774`. A equipe do projeto confirmou o teste dos resets no veículo.
+- **Jeep Compass 2.0 Multijet diesel** mantém o perfil de referência com motor `55265162` e painel `53236153`. Os perfis Fiat Toro, 500X e Tipo são de leitura.
+- **Sobre o app → Dispositivos compatíveis** reúne veículos, celulares e adaptadores. A presença no catálogo não garante todas as funções.
+
+No modo automático, o app verifica também o software e sua versão. Nos perfis manuais do Compass e do Renegade 2.0 diesel, é possível zerar os avisos de revisão e de troca de óleo com software diferente ou sem identificação de versão. O hardware do motor e do painel precisa corresponder ao perfil escolhido. A compatibilidade com outras versões de software não foi testada no veículo. Confirme o serviço realizado e aceite o termo de responsabilidade a cada reset manual.
+
+Para os resets, o app exige a confirmação do termo de responsabilidade, as centrais correspondentes, o carro parado e o motor desligado. A seleção manual sozinha não habilita os comandos. Confira o perfil antes de usar, pois o modelo não é validado automaticamente pelo chassi.
+
 ## [v1.0.8](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.8)
 
 - **Primeiros passos** — O guia apresenta as seis abas. Para consultá-lo novamente, abra **Sobre o app → Rever tutorial**.
