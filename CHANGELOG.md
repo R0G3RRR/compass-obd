@@ -2,6 +2,15 @@
 
 [Voltar ao aplicativo e ao download](README.md)
 
+## [v1.0.11](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.11)
+
+- O app conecta diretamente ao Jeep Compass pelo ELM327, sem selecionar ou reconhecer um perfil na conexão.
+- A busca de falhas consulta oito módulos mesmo quando a identificação do motor falha. A aba **Erros** informa quais módulos responderam e sinaliza leituras incompletas.
+- A varredura reutiliza a conexão Bluetooth e tenta novamente a leitura de módulos principais sem resposta.
+- Os resets de revisão e óleo ficam em **Manutenção**. Cada operação exige confirmação do serviço, conferência da central de destino, veículo parado, motor desligado e tensão adequada.
+
+A correção foi testada em simulação com respostas registradas no Compass. A validação desta versão em veículo real ainda está pendente.
+
 ## [v1.0.10](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.10)
 
 - A seção **Resets manuais** aparece no início da aba **Manutenção** ao escolher Compass, Renegade, Toro, 500X ou Tipo.

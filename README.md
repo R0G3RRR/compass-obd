@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Plataforma-Android%20(APK%20Universal)-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.10-F59E0B?style=for-the-badge" alt="Versão v1.0.10" />
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.11-F59E0B?style=for-the-badge" alt="Versão v1.0.11" />
   <img src="https://img.shields.io/badge/Protocolo-OBD--II%20%2F%20UDS%20CAN-38BDF8?style=for-the-badge" alt="OBD-II / UDS" />
 </p>
 
@@ -52,16 +52,10 @@ No aplicativo, abra **ⓘ Sobre o app → Dispositivos compatíveis**.
 | Adaptadores exclusivamente BLE ou USB | Sem conexão direta pelo APK. |
 | iPhone e iPad | O APK é exclusivo para Android. |
 
-### Veículos e nível de validação
+### Veículo de referência
 
-| Veículo | O que foi verificado |
-|---|---|
-| Jeep Compass 2.0 Multijet diesel 2018 | Veículo de referência para diagnóstico e manutenção. Os novos indicadores ainda estão em validação. |
-| Jeep Renegade 2.0 Multijet diesel 2016 | Leitura de falhas e correções dos bicos. Resets de revisão e óleo testados no veículo com motor `55265162` e painel `100224774`. |
-| Fiat Toro 2.0, Fiat 500X 1.6 e 2.0, Fiat Tipo 1.6 Multijet diesel | Coleta e seleção manual disponíveis. Compatibilidade em veículo real ainda sem confirmação. |
-| Jeep Commander e outras versões de Compass e Renegade | Disponíveis no catálogo para identificação. Os recursos variam conforme a central. |
+Esta versão é dedicada ao **Jeep Compass**, com o 2.0 Multijet diesel 2018 como referência. Conecte o ELM327 e abra **Erros** para conferir quais módulos responderam. A seleção de veículo foi removida. A atualização foi testada em simulação com respostas registradas no Compass e ainda aguarda validação no carro.
 
-Com o carro parado, abra **Manut. → Coletar perfil do veículo**. A escolha do modelo serve para identificar a coleta. O app verifica separadamente as centrais do motor e do painel. Use apenas as leituras fora dos perfis validados e confira os valores experimentais no painel do carro.
 
 ## Capturas de tela
 
@@ -94,7 +88,7 @@ Com o carro parado, abra **Manut. → Coletar perfil do veículo**. A escolha do
 ### 2. Erros (Diagnóstico, Limpeza Segura & Base Offline)
 - **Sincronização automática ao conectar:** assim que o carro conecta (ou a ignição desperta), o app busca automaticamente erros multi-módulo, Freeze Frame, dados de manutenção com o carro parado e correção dos bicos injetores quando o motor entra em movimento.
 - **Monitoramento contínuo em movimento:** checagem periódica somente leitura de códigos confirmados e pendentes.
-- **Varredura multi-módulo sob demanda:** leitura de falhas via OBD-II padrão e UDS (Motor, Câmbio, Painel, Carroceria, além de consulta estendida a ABS/ESC, Direção EPS, 4x4/AWD e Clima) com **agrupamento inteligente** de códigos da mesma descrição.
+- **Varredura multi-módulo sob demanda:** leitura de falhas via OBD-II padrão e UDS (Motor, Câmbio, Painel, Carroceria, além de consulta estendida a Chave/TPMS, Direção EPS, 4x4/AWD e Clima) com **agrupamento inteligente** de códigos da mesma descrição.
 - **Freeze Frame (Foto do Momento do Erro):** leitura via OBD-II Modo `02` mostrando velocidade, giro (RPM), temperatura, carga e pressão no instante em que a última falha ocorreu.
 - **Limpeza de erros memorizados** limitada ao motor e ao painel identificados, com o carro parado, motor desligado, tensão verificada e nova leitura das falhas.
 - **Histórico salvo localmente no celular:** os erros detectados (com data e hora) e eventuais falhas de conexão permanecem salvos no aparelho mesmo após fechar e reabrir o app.
@@ -115,13 +109,7 @@ Com o carro parado, abra **Manut. → Coletar perfil do veículo**. A escolha do
 
 ### 4. Manutenção Preventiva (com travas de segurança)
 
-**Perfis de veículo** — Em **Manut. → Escolher Veículo**, use o reconhecimento automático ou escolha o veículo. O app salva a seleção.
-
-- A seção **Resets manuais** aparece no início da aba **Manutenção** ao escolher Compass, Renegade, Toro, 500X ou Tipo.
-- O app confere o painel para zerar o aviso de revisão e a central do motor para registrar a troca de óleo. Se uma central estiver sem identificação, a outra pode continuar disponível. Use **Verificar centrais novamente** para repetir a leitura.
-- A confirmação pode ser aberta enquanto o app aguarda a leitura de velocidade ou rotação. Antes do envio, o app exige veículo parado, motor desligado e tensão adequada.
-
-O modo automático mantém a verificação de software e versão. No modo manual, cada reset exige hardware compatível e aceite individual do termo após o serviço. A presença do botão não garante compatibilidade. Os perfis Fiat ainda não foram validados em veículo real.
+Em **Manutenção → Revisão e troca de óleo**, confirme apenas o serviço realizado. Antes de cada reset, o app confere a referência da central de destino e as condições do veículo. A leitura de falhas independe dessa conferência.
 
 - **Saúde do Filtro DPF, Bicos Injetores & Vida Útil do Óleo (Diesel):** leitura direta via UDS da obstrução do filtro DPF (`%`), status da regeneração, **distância desde a última regeneração (km)**, **média entre regenerações (km)**, equilíbrio dos **4 bicos injetores (`mm³/i`)** com avaliação automática em linguagem simples e percentual de **vida útil restante do óleo** (`100%` -> `0%`).
 - **Vistoria & Saúde Geral:** leitura do **odômetro real na central do motor (ECM)**, consumo medido (`l/h`), pressão Rail e turbo desejados, chassi eletrônico (VIN), status da luz de injeção (MIL), prontidão de emissões (*Readiness Monitors*) e códigos de peça originais das centrais eletrônicas com cópia rápida.
@@ -155,7 +143,7 @@ Abra **Saúde** para consultar os oito sistemas monitorados. O aplicativo indica
 
 Em motores diesel compatíveis, a aba Manutenção e o PDF incluem até dez indicadores de regeneração do filtro, trocas de óleo e carga da bateria. Confira no veículo qualquer distância de revisão marcada como experimental.
 
-As distâncias de regeneração do DPF estão em validação. A vida útil estimada do óleo não mede o nível no motor. As permissões usam as centrais e o combustível, sem validação automática do chassi. Fora dos perfis validados de Compass e Renegade, use apenas as leituras.
+As distâncias de regeneração do DPF estão em validação. A vida útil estimada do óleo não mede o nível no motor. As permissões usam as centrais e o combustível, sem validação automática do chassi.
 
 ---
 
@@ -174,11 +162,11 @@ As distâncias de regeneração do DPF estão em validação. A vida útil estim
 4. Conclua a instalação e abra o **Compass OBD**.
 5. No primeiro uso via Bluetooth, pareie seu adaptador OBD-II nas configurações do Android, abra a aba **Conexão**, toque em **Buscar Aparelhos Bluetooth** e aceite a permissão de dispositivos próximos.
 
-### Verificação de integridade (`v1.0.10`)
+### Verificação de integridade (`v1.0.11`)
 
 ```text
 Arquivo: compass_obd.apk
-SHA-256: C45E59ED51B980E32AD2A18CAD37918049E2403EA2062DD7D6E457819FC30AD3
+SHA-256: 40FB6FAE636262E9BB1D37470A22473C5379685A7D7FCC851A9258D23F26C723
 ```
 
 ---
