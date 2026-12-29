@@ -2,6 +2,22 @@
 
 [Voltar ao aplicativo e ao download](README.md)
 
+## [v1.0.12](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.12)
+
+**Erros (DTCs)**
+- Recuperação automática de falhas reais no BCM e RFH mesmo em adaptadores ELM327 v2.1 com corte de resposta, filtrando testes incompletos.
+- Varredura mais rápida focada apenas nos 5 módulos compatíveis com ELM327 Bluetooth comum (`ECM`, `TCM`, `IPC`, `BCM` e `RFH`), sem exibir falso "Nenhum erro" em leituras parciais.
+- Catálogo offline ampliado (incluindo `U110D` — sirene do alarme e `B259A` — módulo RFH / chave / TPMS).
+
+**DPF e Manutenção**
+- Card **Histórico de regenerações** completo com totais da central (concluídas, interrompidas, duração e temperatura médias, alerta DPF, hodômetro estimado da última) e registros salvos no celular.
+- Corrigida perda inicial de leitura de DPF e óleo na ECM em ELM327 v2.1.
+- Botão **Ler Dados Atuais do Carro** desabilita automaticamente após leitura completa na conexão atual.
+
+**Painel e Saúde**
+- Aba **Saúde** com semáforo **Verde** (OK), **Laranja** (Atenção) e **Vermelho** (Perigo) e correção da cor da vida útil do óleo.
+- Botão **Atualização automática** movido para o topo da aba **Painel**.
+
 ## [v1.0.11](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.11)
 
 - O app conecta diretamente ao Jeep Compass pelo ELM327, sem selecionar ou reconhecer um perfil na conexão.

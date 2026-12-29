@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Plataforma-Android%20(APK%20Universal)-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.11-F59E0B?style=for-the-badge" alt="Versão v1.0.11" />
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.12-F59E0B?style=for-the-badge" alt="Versão v1.0.12" />
   <img src="https://img.shields.io/badge/Protocolo-OBD--II%20%2F%20UDS%20CAN-38BDF8?style=for-the-badge" alt="OBD-II / UDS" />
 </p>
 
