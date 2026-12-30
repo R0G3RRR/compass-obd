@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Plataforma-Android%20(APK%20Universal)-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.12-F59E0B?style=for-the-badge" alt="Versão v1.0.12" />
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.13-F59E0B?style=for-the-badge" alt="Versão v1.0.13" />
   <img src="https://img.shields.io/badge/Protocolo-OBD--II%20%2F%20UDS%20CAN-38BDF8?style=for-the-badge" alt="OBD-II / UDS" />
 </p>
 
@@ -54,7 +54,7 @@ No aplicativo, abra **ⓘ Sobre o app → Dispositivos compatíveis**.
 
 ### Veículo de referência
 
-Esta versão é dedicada ao **Jeep Compass**, com o 2.0 Multijet diesel 2018 como referência. Conecte o ELM327 e abra **Erros** para conferir quais módulos responderam. A seleção de veículo foi removida. A atualização foi testada em simulação com respostas registradas no Compass e ainda aguarda validação no carro.
+Esta versão é dedicada ao **Jeep Compass**, com o 2.0 Multijet diesel 2018 como referência. Conecte o ELM327 e abra **Erros** para conferir quais módulos responderam. O app aproveita a pausa de seis segundos antes da consulta avançada do motor para ler outras centrais. Testamos a sequência pelo notebook no carro e reproduzimos as respostas nos testes do app.
 
 
 ## Capturas de tela
@@ -86,9 +86,9 @@ Esta versão é dedicada ao **Jeep Compass**, com o 2.0 Multijet diesel 2018 com
 - **Pedal & Diagnóstico:** sensores duplos do pedal do acelerador (D / E) e distância percorrida desde a última limpeza de falhas (km).
 
 ### 2. Erros (Diagnóstico, Limpeza Segura & Base Offline)
-- **Sincronização automática ao conectar:** assim que o carro conecta (ou a ignição desperta), o app busca automaticamente erros multi-módulo, Freeze Frame, dados de manutenção com o carro parado e correção dos bicos injetores quando o motor entra em movimento.
+- **Sincronização automática ao conectar:** assim que o carro conecta (ou a ignição desperta), o app busca automaticamente erros multi-módulo, Freeze Frame, dados de manutenção com o carro parado e correção dos bicos injetores com o carro parado e o motor em marcha lenta.
 - **Monitoramento contínuo em movimento:** checagem periódica somente leitura de códigos confirmados e pendentes.
-- **Varredura multi-módulo sob demanda:** leitura de falhas via OBD-II padrão e UDS (Motor, Câmbio, Painel, Carroceria, além de consulta estendida a Chave/TPMS, Direção EPS, 4x4/AWD e Clima) com **agrupamento inteligente** de códigos da mesma descrição.
+- **Varredura de falhas** — O motor e o câmbio respondem às consultas básicas OBD-II. A varredura avançada inclui motor, painel, carroceria e chave/TPMS. O relatório identifica a cobertura básica do câmbio. O app agrupa códigos com a mesma descrição.
 - **Freeze Frame (Foto do Momento do Erro):** leitura via OBD-II Modo `02` mostrando velocidade, giro (RPM), temperatura, carga e pressão no instante em que a última falha ocorreu.
 - **Limpeza de erros memorizados** limitada ao motor e ao painel identificados, com o carro parado, motor desligado, tensão verificada e nova leitura das falhas.
 - **Histórico salvo localmente no celular:** os erros detectados (com data e hora) e eventuais falhas de conexão permanecem salvos no aparelho mesmo após fechar e reabrir o app.
@@ -162,11 +162,11 @@ As distâncias de regeneração do DPF estão em validação. A vida útil estim
 4. Conclua a instalação e abra o **Compass OBD**.
 5. No primeiro uso via Bluetooth, pareie seu adaptador OBD-II nas configurações do Android, abra a aba **Conexão**, toque em **Buscar Aparelhos Bluetooth** e aceite a permissão de dispositivos próximos.
 
-### Verificação de integridade (`v1.0.11`)
+### Verificação de integridade (`v1.0.13`)
 
 ```text
 Arquivo: compass_obd.apk
-SHA-256: 40FB6FAE636262E9BB1D37470A22473C5379685A7D7FCC851A9258D23F26C723
+SHA-256: AFD4C4646F607EB1A04440CBD149E46CB775B85EB0D946FC33A0F822122D3036
 ```
 
 ---

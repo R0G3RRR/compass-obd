@@ -2,6 +2,15 @@
 
 [Voltar ao aplicativo e ao download](README.md)
 
+## [v1.0.13](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.13)
+
+- **Motor** — O app aguarda seis segundos desde a última consulta OBD-II antes da varredura avançada do motor. Nesse intervalo, consulta as demais centrais. A leitura do motor prioriza falhas ativas, pendentes e confirmadas.
+- **Câmbio** — A leitura básica OBD-II mantém os códigos confirmados e pendentes. A vistoria continua consultando a identificação da central. A busca de falhas deixou de enviar consultas avançadas ao câmbio.
+- **Saúde do veículo** — A tela e o relatório indicam a cobertura básica do câmbio. Se faltar uma das duas respostas, a leitura fica incompleta.
+- **Óleo** — A avaliação segue a vida útil estimada. O registro técnico 194F deixou de gerar alerta isoladamente. O modo offline deixou de identificar o motor como Flex por falta de conexão.
+
+A sequência de leitura foi testada no Compass 2.0 Multijet diesel 2018 com ELM327 Bluetooth pelo notebook. O aplicativo foi testado com respostas gravadas do veículo. A cobertura varia conforme a central e o adaptador.
+
 ## [v1.0.12](https://github.com/R0G3RRR/compass-obd/releases/tag/v1.0.12)
 
 **Erros (DTCs)**
